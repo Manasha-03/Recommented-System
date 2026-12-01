@@ -1,0 +1,21 @@
+# IMPLEMENTATION CHECKLIST
+
+- [x] React/Vite frontend
+- [x] FastAPI backend
+- [x] SQLite database
+- [x] Product catalog
+- [x] User model
+- [x] Behavior/event tracking
+- [x] Content-based TF-IDF recommendation
+- [x] Collaborative recommendation signal
+- [x] Real-time behavior weighting
+- [x] Personalized recommendations
+- [x] Cross-selling
+- [x] Upselling
+- [x] Adaptive recommendation updates
+- [x] Integrated shopping chatbot
+- [x] Search
+- [x] Activity/history
+- [x] Demo seed data
+- [x] API documentation
+- [x] Environment examples
